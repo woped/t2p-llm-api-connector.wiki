@@ -1,1 +1,2 @@
-Description: This page lists all available endpoints and their functionality.
+**Description:** This page lists all available endpoints and their functionality.
+
