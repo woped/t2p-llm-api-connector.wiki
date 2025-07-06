@@ -2,8 +2,8 @@
 
 **Content:**
 * **Prerequisites:**
-* * Install Python 3.8+
-* * Install WSL (if on Windows) and Docker (optional)
+  * Install Python 3.8+
+  * Install WSL (if on Windows) and Docker (optional)
 * **Setup Instructions:**
     1. Clone the repository.
     2. Install the requirements:
@@ -15,8 +15,8 @@
        or alternatively:
        `flask run`
 * **Docker Setup (Optional):**
-* * To build the docker image, navigate to the root directory of the project and run the following command:
+  * To build the docker image, navigate to the root directory of the project and run the following command:
     `docker build -t llm-api-connector .`
-* * To run the application in docker, run the following command:
+  * To run the application in docker, run the following command:
     `docker run -p 5000:5000 llm-api-connector`
-* * The application will be accessible at http://localhost:5000/.
+  * The application will be accessible at http://localhost:5000/.
